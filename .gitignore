@@ -1,0 +1,15 @@
+# secrets & environments
+.env
+.venv/
+venv/
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+# generated files
+output/
+assets/screenshots/*.png
+*.log
+.idea/
+.vscode/
+.DS_Store
